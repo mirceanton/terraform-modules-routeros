@@ -27,7 +27,7 @@ jobs:
 
       - name: Discover modules
         id: scan
-        uses: mirceanton/action-folder-matrix@a6b303300a376b3db3f09ec6c991e2719e4ce076 # v3.0.14
+        uses: mirceanton/action-folder-matrix@22844fe248dca4aedd0514df55e3f0a54bddd941 # v3.0.15
         with:
           path: "./modules"
 
