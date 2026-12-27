@@ -3,7 +3,7 @@
 > [!WARNING]
 > **This repository is archived and no longer maintained.**
 >
-> The modules now live in [`mirceanton/mikrotik-terraform`](https://github.com/mirceanton/mikrotik-terraform/tree/main/infrastructure/mikrotik/modules), where I develop them alongside the configuration that uses them. They may change there without notice or versioned releases.
+> The modules now live in [`mirceanton/mikrotik-terraform`](https://github.com/mirceanton/mikrotik-terraform/tree/main/modules), where I develop them alongside the configuration that uses them. They may change there without notice or versioned releases.
 >
 > - **Git sources keep working.** This repository will stay up, so references such as `?ref=v0.4.0` are unaffected.
 > - **The OCI images on `ghcr.io` will be deleted on January 16, 2027.** If you use them, switch to a Git source or fork this repository before then.
